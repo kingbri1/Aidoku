@@ -17,4 +17,4 @@ UBIQUITY_KVSTORE_ID         = $(TeamIdentifierPrefix)$(PRODUCT_BUNDLE_IDENTIFIER
 
 // Store build
 // Dev / sideload build (leave flag 'CANONICAL_BUILD' undefined)
-OTHER_SWIFT_FLAGS = $(inherited) -DCANONICAL_BUILD
+//OTHER_SWIFT_FLAGS = $(inherited) -DCANONICAL_BUILD
